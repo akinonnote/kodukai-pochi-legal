@@ -3,29 +3,29 @@
 
 @import "{{ site.theme }}";
 
+.page-header {
+  display: none !important;
+}
+
 .main-content {
   font-size: 14px !important;
   line-height: 1.7 !important;
 }
 
-.main-content h1 {
-  font-size: 22px !important;
+h1 {
+  font-size: 20px !important;
 }
 
-.main-content h2 {
+h2 {
   font-size: 17px !important;
   margin-top: 1.4em !important;
 }
 
-.main-content h3 {
+h3 {
   font-size: 15px !important;
 }
 
 .main-content p,
 .main-content li {
   font-size: 14px !important;
-}
-
-.page-header h1 {
-  font-size: 18px !important;
 }
