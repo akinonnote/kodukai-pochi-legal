@@ -3,6 +3,9 @@ title: 特定商取引法に基づく表記
 ---
 
 <style>
+  /* 見出し横に自動表示されるアンカーリンク（鎖アイコン）を非表示 */
+  .anchorjs-link { display:none !important; }
+
   html, body { min-height:100%; background:#f7f5f0 !important; }
   body { color:#514d47; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif; }
   header, .page-header, .project-name, .page-header h1, .page-header h2 { display:none !important; }
