@@ -10,7 +10,7 @@ title: 特定商取引法に基づく表記
   body { color:#514d47; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif; }
   header, .page-header, .project-name, .page-header h1, .page-header h2 { display:none !important; }
   .main-content { max-width:none !important; margin:0 auto !important; padding:0 !important; background:transparent !important; border:0 !important; box-shadow:none !important; }
-  .pochi-legal-page { box-sizing:border-box; max-width:900px; margin:34px auto 64px; padding:0 22px; color:#514d47; line-height:1.9; }
+  .pochi-legal-page { box-sizing:border-box; max-width:900px; margin:12px auto 64px; padding:0 22px; color:#514d47; line-height:1.9; }
   .pochi-legal-page * { box-sizing:border-box; }
   .pochi-legal-top { display:flex; align-items:center; justify-content:flex-end; gap:16px; margin:0 4px 18px; color:#817a70; font-size:13px; letter-spacing:.04em; }
   .pochi-legal-home { color:#89764f !important; text-decoration:none; border-bottom:1px solid #d8cdb8; padding-bottom:2px; }
@@ -28,7 +28,7 @@ title: 特定商取引法に基づく表記
   .pochi-legal-contact { display:inline-block; margin-top:2px; padding:9px 14px; border:1px solid #e9e3d9; border-radius:10px; background:#fbfaf7; color:#89764f !important; text-decoration:none; }
   .pochi-legal-bottom { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 20px; margin:28px 4px 0; color:#91897e; font-size:12px; }
   @media(max-width:600px) {
-    .pochi-legal-page { margin:18px auto 36px; padding:0 12px; }
+    .pochi-legal-page { margin:8px auto 36px; padding:0 12px; }
     .pochi-legal-top { margin:0 5px 13px; font-size:12px; }
     .pochi-legal-card { padding:25px 20px 30px; border-radius:20px; }
     .pochi-legal-title { margin-bottom:25px; padding-bottom:20px; font-size:24px; }
