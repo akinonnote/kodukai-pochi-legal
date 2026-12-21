@@ -6,7 +6,7 @@ title: こづかいポチ
   .pochi-site { --ink:#514d47; --muted:#817a70; --paper:#fbfaf7; --line:#e9e3d9; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif; line-height:1.85; }
   .pochi-site * { box-sizing:border-box; }
   .pochi-hero { background:linear-gradient(145deg,#fbf8ef,#f5f0e6); border:1px solid var(--line); border-radius:28px; padding:clamp(28px,6vw,64px) 22px; text-align:center; }
-  .pochi-mark { width:76px; height:76px; margin:0 auto 18px; border-radius:24px; display:grid; place-items:center; background:#c9c1b4; color:#fff; font-size:42px; font-weight:700; box-shadow:0 5px 14px #514d471c; }
+  .pochi-mark { display:block; width:76px; height:76px; margin:0 auto 18px; border-radius:20px; object-fit:cover; box-shadow:0 5px 14px #514d471c; }
   .pochi-hero h1 { font-size:clamp(2rem,6vw,3.1rem); line-height:1.45; margin:8px 0 18px; letter-spacing:.02em; }
   .pochi-hero p { max-width:600px; margin:0 auto; color:var(--muted); }
   .pochi-section { max-width:780px; margin:58px auto; padding:0 8px; }
@@ -25,7 +25,7 @@ title: こづかいポチ
 
 <div class="pochi-site">
   <section class="pochi-hero">
-    <div class="pochi-mark" aria-hidden="true">P</div>
+    <img class="pochi-mark" src="https://raw.githubusercontent.com/akinonnote/kodukai_pochi/main/web/icons/Icon-192.png" alt="こづかいポチのアプリアイコン">
     <h1>お手伝いの記録を、<br>もっとかんたんにしませんか。</h1>
     <p>「こづかいポチ」は、子どものお手伝いやお小遣いを、少ないタップで記録できるアプリです。毎日のちょっとした頑張りを、気軽に残していけます。</p>
   </section>
