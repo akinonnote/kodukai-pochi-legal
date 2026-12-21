@@ -2,6 +2,122 @@
 title: プライバシーポリシー
 ---
 
+<style>
+:root {
+  --pochi-ink: #514d47;
+  --pochi-muted: #817a70;
+  --pochi-paper: #fbfaf7;
+  --pochi-line: #e9e3d9;
+  --pochi-accent: #c9b98f;
+  --pochi-accent-deep: #89764f;
+}
+html, body {
+  min-height: 100%;
+  background: var(--pochi-paper) !important;
+}
+body {
+  color: var(--pochi-ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+  line-height: 1.9;
+}
+header, .page-header, .project-name, .page-header h1, .page-header h2 {
+  display: none !important;
+}
+.main-content {
+  box-sizing: border-box;
+  max-width: 820px !important;
+  margin: 42px auto !important;
+  padding: clamp(28px, 5vw, 58px) clamp(22px, 6vw, 68px) !important;
+  background: #fff !important;
+  border: 1px solid var(--pochi-line);
+  border-radius: 26px;
+  box-shadow: 0 12px 36px rgba(81, 77, 71, .055);
+  color: var(--pochi-ink);
+  font-size: 15px !important;
+  line-height: 1.95 !important;
+}
+.main-content::before {
+  content: "こづかいポチ  ·  INFORMATION";
+  display: inline-block;
+  margin: 0 0 22px;
+  color: var(--pochi-accent-deep);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+.main-content h1 {
+  margin: 0 0 38px !important;
+  padding: 0 0 24px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--pochi-line) !important;
+  color: var(--pochi-ink);
+  font-size: clamp(24px, 4vw, 29px) !important;
+  font-weight: 700;
+  letter-spacing: .025em;
+  line-height: 1.5;
+}
+.main-content h2 {
+  margin: 42px 0 17px !important;
+  padding: 11px 16px !important;
+  border: 1px solid #eee8dc !important;
+  border-left: 4px solid var(--pochi-accent) !important;
+  border-radius: 0 12px 12px 0;
+  background: #fbf9f4;
+  color: #625b51;
+  font-size: 17px !important;
+  font-weight: 700;
+  line-height: 1.65;
+}
+.main-content h3 {
+  margin: 28px 0 10px !important;
+  color: #625b51;
+  font-size: 15px !important;
+  font-weight: 700;
+}
+.main-content p, .main-content li {
+  color: #625d55;
+  font-size: 14px !important;
+  line-height: 1.95;
+}
+.main-content p { margin: 0 0 17px; }
+.main-content ul, .main-content ol { padding-left: 1.5em; }
+.main-content li { margin: 6px 0; padding-left: .15em; }
+.main-content a, .main-content a:visited {
+  color: var(--pochi-accent-deep) !important;
+  text-decoration-color: #cfc2a8 !important;
+  text-underline-offset: 3px;
+}
+.main-content a:hover { color: #6e5b38 !important; }
+.main-content hr {
+  height: 1px;
+  margin: 34px 0;
+  background: var(--pochi-line);
+  border: 0;
+}
+.main-content strong { color: var(--pochi-ink); }
+@media (max-width: 600px) {
+  .main-content {
+    margin: 16px 12px !important;
+    padding: 26px 20px 32px !important;
+    border-radius: 20px;
+    font-size: 14px !important;
+  }
+  .main-content::before { margin-bottom: 18px; font-size: 10px; }
+  .main-content h1 {
+    margin-bottom: 30px !important;
+    padding-bottom: 19px !important;
+    font-size: 23px !important;
+  }
+  .main-content h2 {
+    margin-top: 34px !important;
+    padding: 10px 12px !important;
+    font-size: 16px !important;
+  }
+  .main-content h3 { font-size: 14px !important; }
+  .main-content p, .main-content li { font-size: 13px !important; }
+}
+</style>
+
 # プライバシーポリシー
 
 「こづかいポチ」（以下「本アプリ」）は、お子さまのお小遣いを記録するためのアプリです。本アプリにおける情報の取り扱いは、以下のとおりです。
