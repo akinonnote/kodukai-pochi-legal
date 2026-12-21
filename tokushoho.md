@@ -9,8 +9,7 @@ title: 特定商取引法に基づく表記
   .main-content { max-width:none !important; margin:0 auto !important; padding:0 !important; background:transparent !important; border:0 !important; box-shadow:none !important; }
   .pochi-legal-page { box-sizing:border-box; max-width:900px; margin:34px auto 64px; padding:0 22px; color:#514d47; line-height:1.9; }
   .pochi-legal-page * { box-sizing:border-box; }
-  .pochi-legal-top { display:flex; align-items:center; justify-content:space-between; gap:16px; margin:0 4px 18px; color:#817a70; font-size:13px; letter-spacing:.04em; }
-  .pochi-legal-brand { font-weight:700; color:#625b51; }
+  .pochi-legal-top { display:flex; align-items:center; justify-content:flex-end; gap:16px; margin:0 4px 18px; color:#817a70; font-size:13px; letter-spacing:.04em; }
   .pochi-legal-home { color:#89764f !important; text-decoration:none; border-bottom:1px solid #d8cdb8; padding-bottom:2px; }
   .pochi-legal-card { background:#fff; border:1px solid #e9e3d9; border-radius:26px; padding:clamp(26px,5vw,58px); box-shadow:0 14px 40px rgba(81,77,71,.06); }
   .pochi-legal-eyebrow { margin:0 0 12px; color:#9a8966; font-size:11px; font-weight:700; letter-spacing:.16em; }
@@ -38,7 +37,7 @@ title: 特定商取引法に基づく表記
 </style>
 
 <div class="pochi-legal-page">
-  <div class="pochi-legal-top"><span class="pochi-legal-brand">こづかいポチ</span><a class="pochi-legal-home" href="./">ホームに戻る</a></div>
+  <div class="pochi-legal-top"><a class="pochi-legal-home" href="./">ホームに戻る</a></div>
   <main class="pochi-legal-card">
     <p class="pochi-legal-eyebrow">LEGAL INFORMATION</p>
     <h1 class="pochi-legal-title">特定商取引法に基づく表記</h1>
