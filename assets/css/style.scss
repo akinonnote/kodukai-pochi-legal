@@ -32,8 +32,8 @@ header,
   margin: 36px auto !important;
   padding: clamp(22px, 5vw, 52px) !important;
   color: #514d47;
-  font-size: 15px !important;
-  line-height: 1.9 !important;
+  font-size: 13px !important;
+  line-height: 1.85 !important;
 }
 
 .main-content h1 {
@@ -41,7 +41,7 @@ header,
   padding: 0 0 22px;
   border-bottom: 1px solid #e9e3d9;
   color: #514d47;
-  font-size: clamp(24px, 4vw, 30px) !important;
+  font-size: 22px !important;
   line-height: 1.5;
   text-align: center;
 }
@@ -51,7 +51,7 @@ header,
   padding: 2px 0 2px 14px;
   border-left: 4px solid #d9c79e;
   color: #625b51;
-  font-size: 18px !important;
+  font-size: 14px !important;
   line-height: 1.6;
 }
 
@@ -64,7 +64,7 @@ header,
 .main-content p,
 .main-content li {
   color: #625d55;
-  font-size: 15px !important;
+  font-size: 13px !important;
 }
 
 .main-content p {
@@ -96,15 +96,15 @@ header,
   .main-content {
     margin: 14px auto !important;
     padding: 24px 20px !important;
-    font-size: 14px !important;
+    font-size: 13px !important;
   }
 
   .main-content p,
   .main-content li {
-    font-size: 14px !important;
+    font-size: 13px !important;
   }
 
   .main-content h2 {
-    font-size: 17px !important;
+    font-size: 16px !important;
   }
 }
