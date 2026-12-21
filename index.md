@@ -7151,6 +7151,7 @@ nAsAmbTlA7+raPlIU8vHtmKrx6gJF2EPYY/GKZeWicRRcy7PR/cX6wD/j4jb
       <a href="./privacy-policy">プライバシーポリシー</a>
       <a href="./terms-of-use">利用規約</a>
       <a href="./tokushoho">特定商取引法に基づく表記</a>
+      <a href="./support">サポート・お問い合わせ</a>
       <a href="mailto:akinonnote@gmail.com">お問い合わせ</a>
     </nav>
     <div>© 2026 Akino</div>
