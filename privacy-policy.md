@@ -37,13 +37,11 @@ title: プライバシーポリシー
     .pochi-legal-section h2 { font-size:15px; }
     .pochi-legal-section p, .pochi-legal-section li { font-size:13px; }
   }
+  .pochi-legal-return { color:#817a70; font-size:12px; }
 </style>
 
 <div class="pochi-legal-page">
-  <div class="pochi-legal-top">
-    
-    <a class="pochi-legal-home" href="./">ホームに戻る</a>
-  </div>
+  <div class="pochi-legal-top"><a class="pochi-legal-home" href="./">ホームに戻る</a></div>
   <main class="pochi-legal-card">
     <p class="pochi-legal-eyebrow">PRIVACY POLICY</p>
     <h1 class="pochi-legal-title">プライバシーポリシー</h1>
@@ -111,3 +109,14 @@ title: プライバシーポリシー
     <span>運営者：Akino</span>
   </div>
 </div>
+
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('from') === 'app') { try { sessionStorage.setItem('pochiOpenedFromApp', '1'); } catch (_) {} }
+  let fromApp = false;
+  try { fromApp = sessionStorage.getItem('pochiOpenedFromApp') === '1'; } catch (_) {}
+  const top = document.querySelector('.pochi-legal-top');
+  if (fromApp && top) top.innerHTML = '<span class="pochi-legal-return">アプリに戻るには、このページを閉じてください</span>';
+})();
+</script>
