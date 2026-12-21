@@ -3,6 +3,9 @@ title: こづかいポチ
 ---
 
 <style>
+  /* 見出し横に自動表示されるアンカーリンク（鎖アイコン）を非表示 */
+  .anchorjs-link { display:none !important; }
+
   .pochi-site { --ink:#514d47; --muted:#817a70; --paper:#fbfaf7; --line:#e9e3d9; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif; line-height:1.85; }
   .pochi-site * { box-sizing:border-box; }
   .pochi-hero { background:linear-gradient(145deg,#fbf8ef,#f5f0e6); border:1px solid var(--line); border-radius:28px; padding:clamp(28px,6vw,64px) 22px; text-align:center; }
