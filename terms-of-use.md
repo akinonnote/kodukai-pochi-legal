@@ -16,7 +16,7 @@ title: 利用規約
   .pochi-legal-home { color:#89764f !important; text-decoration:none; border-bottom:1px solid #d8cdb8; padding-bottom:2px; }
   .pochi-legal-card { background:#fff; border:1px solid #e9e3d9; border-radius:26px; padding:clamp(26px,5vw,58px); box-shadow:0 14px 40px rgba(81,77,71,.06); }
   .pochi-legal-eyebrow { margin:0 0 12px; color:#9a8966; font-size:11px; font-weight:700; letter-spacing:.16em; }
-  .pochi-legal-page h1.pochi-legal-title { margin:0 0 34px; padding:0 0 25px; border-bottom:1px solid #eee9e1; color:#514d47; font-size:22px !important; font-weight:700; letter-spacing:0; line-height:1.5; white-space:nowrap; }
+  .pochi-legal-page h1.pochi-legal-title.pochi-legal-title-terms { margin:0 0 34px; padding:0 0 25px; border-bottom:1px solid #eee9e1; color:#514d47; font-size:20px !important; font-weight:700; letter-spacing:0; line-height:1.5; white-space:nowrap; }
   .pochi-legal-intro { margin:0 0 30px; color:#6d665d; font-size:15px; line-height:2; }
   .pochi-legal-section { margin:34px 0 0; }
   .pochi-legal-section h2 { margin:0 0 14px; padding:11px 15px; border-left:4px solid #c9b98f; border-radius:0 10px 10px 0; background:#faf8f3; color:#625b51; font-size:16px; font-weight:700; line-height:1.6; }
@@ -31,7 +31,7 @@ title: 利用規約
     .pochi-legal-page { max-width:940px; margin:4px auto 36px; padding:0 12px; }
     .pochi-legal-top { margin:0 5px 9px; font-size:12px; }
     .pochi-legal-card { padding:25px 20px 30px; border-radius:20px; }
-    .pochi-legal-page h1.pochi-legal-title { margin-bottom:25px; padding-bottom:20px; font-size:clamp(11px,4vw,16px) !important; }
+    .pochi-legal-page h1.pochi-legal-title.pochi-legal-title-terms { margin-bottom:25px; padding-bottom:20px; font-size:20px !important; }
     .pochi-legal-intro { font-size:14px; }
     .pochi-legal-section { margin-top:29px; }
     .pochi-legal-section h2 { font-size:15px; }
@@ -44,7 +44,7 @@ title: 利用規約
   <div class="pochi-legal-top"><a class="pochi-legal-home" href="./">ホームに戻る</a></div>
   <main class="pochi-legal-card">
     <p class="pochi-legal-eyebrow">TERMS OF USE</p>
-    <h1 class="pochi-legal-title">利用規約</h1>
+    <h1 class="pochi-legal-title pochi-legal-title-terms">利用規約</h1>
     <p class="pochi-legal-intro">本利用規約は、「こづかいポチ」（以下「本アプリ」といいます）の利用条件を定めるものです。利用者は、本利用規約に同意したうえで、本アプリを利用するものとします。</p>
     <section class="pochi-legal-section"><h2>第1条（適用）</h2><p>本利用規約は、本アプリの利用に関する開発者と利用者との間の一切の関係に適用されます。</p></section>
     <section class="pochi-legal-section"><h2>第2条（サービス内容）</h2><ol>
