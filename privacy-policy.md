@@ -106,6 +106,7 @@ title: プライバシーポリシー
   </main>
   <div class="pochi-legal-bottom">
     <span>制定日：2026年11月29日</span>
+    <span>施行日：2026年12月24日</span>
     <span>運営者：Akino</span>
   </div>
 </div>

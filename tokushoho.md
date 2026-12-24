@@ -56,7 +56,7 @@ title: 特定商取引法に基づく表記
     <section class="pochi-legal-section"><h2>引渡し時期</h2><p>購入手続きの完了後、直ちにプレミアム機能をご利用いただけます。</p></section>
     <section class="pochi-legal-section"><h2>返品・返金について</h2><p>デジタルコンテンツの性質上、お客様都合による購入後の返品・返金はお受けしておりません。</p><p>返金の可否は、Appleの規定に従って判断されます。なお、アプリに不具合がある場合や法令上返金が認められる場合は、この限りではありません。</p></section>
   </main>
-  <div class="pochi-legal-bottom"><span>制定日：2026年11月29日</span></div>
+  <div class="pochi-legal-bottom"><span>制定日：2026年11月29日</span><span>施行日：2026年12月24日</span></div>
 </div>
 
 <script>
