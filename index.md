@@ -24,6 +24,11 @@ title: こづかいポチ
   .pochi-footer { border-top:1px solid var(--line); margin-top:58px; padding:24px 8px 8px; text-align:center; color:var(--muted); font-size:.88rem; }
   .pochi-links { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin-bottom:10px; }
   .pochi-site a { color:#82704e; text-decoration:underline; text-underline-offset:3px; }
+  .pochi-screenshots-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; align-items:start; }
+  .pochi-screenshot { margin:0; min-width:0; text-align:center; }
+  .pochi-screenshot img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:18px; box-shadow:0 4px 14px rgba(81,77,71,.08); }
+  .pochi-screenshot figcaption { margin-top:10px; color:var(--muted); font-size:.95rem; font-weight:600; }
+  @media (max-width:600px) { .pochi-screenshots-grid { grid-template-columns:1fr; gap:26px; } .pochi-screenshot img { width:min(100%,280px); margin:0 auto; } }
 </style>
 
 <div class="pochi-site">
@@ -7134,6 +7139,25 @@ nAsAmbTlA7+raPlIU8vHtmKrx6gJF2EPYY/GKZeWicRRcy7PR/cX6wD/j4jb
         <h3>記録を振り返って精算</h3>
         <p>カレンダーや一覧から記録を確認して、たまった金額を精算できます。</p>
       </article>
+    </div>
+  </section>
+
+  <section class="pochi-section pochi-screenshots">
+    <h2>アプリの画面を紹介します</h2>
+    <p class="pochi-lead">毎日の記録から、子どもごとの管理や振り返りまで。シンプルな画面で使えます。</p>
+    <div class="pochi-screenshots-grid">
+      <figure class="pochi-screenshot">
+        <img src="./assets/IMG_1485.png" alt="こづかいポチのホーム画面。子どもごとのお小遣い残高を一覧で確認できます。" loading="lazy">
+        <figcaption>子どもごとの金額をホームで確認</figcaption>
+      </figure>
+      <figure class="pochi-screenshot">
+        <img src="./assets/IMG_1486.png" alt="こづかいポチのお小遣い管理画面。金額ボタンをタップして記録できます。" loading="lazy">
+        <figcaption>ボタンをタップしてかんたん記録</figcaption>
+      </figure>
+      <figure class="pochi-screenshot">
+        <img src="./assets/IMG_1487.png" alt="こづかいポチのカレンダー画面。日付ごとの記録と子どもごとの金額を確認できます。" loading="lazy">
+        <figcaption>カレンダーで記録を振り返り</figcaption>
+      </figure>
     </div>
   </section>
 
